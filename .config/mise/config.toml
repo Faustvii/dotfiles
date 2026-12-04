@@ -3,6 +3,7 @@ minimum_release_age = "2d"
 
 [tools]
 dotnet = ["10", "9", "8","7","6"]
+"github:Code000-211/microPi" = { version = "0.3.1", version_prefix = "upi-v", bin = "upi" }
 "github:nklmilojevic/sofka" = "latest"
 node = "24"
 rust = "latest"
