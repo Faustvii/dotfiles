@@ -42,6 +42,8 @@
     ~/.config/MangoHud/: .config/MangoHud/
     ~/.config/hexchat/colors.conf: .config/hexchat/colors.conf
     #   ~/.config/discover_overlay/config.ini: .config/discover_overlay/config.ini
+    ~/.local/share/applications/steam.desktop: .local/share/applications/steam.desktop
+    ~/.config/autostart/steam.desktop: .local/share/applications/steam.desktop
 
     # ── Package Managers ──────────────────────────────────────────
     ~/.config/npm/npmrc: .config/npm/npmrc
