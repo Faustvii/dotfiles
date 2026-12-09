@@ -68,6 +68,7 @@
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
     - [sudo install -Dm644 etc/nfsmount.conf /etc/nfsmount.conf, Installing NFS mount config]
+    - [sudo install -Dm644 etc/X11/xorg.conf.d/20-igpu.conf /etc/X11/xorg.conf.d/20-igpu.conf, Installing X config for the iGPU desktop]
     - [install -d -m 700 ~/.local/share/gnupg, Creating XDG GnuPG home]
     - [
         install -d -m 700 ~/.local/state/keychain && chmod -R go-rwx ~/.local/state/keychain,
